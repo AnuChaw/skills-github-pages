@@ -1,4 +1,4 @@
 ---
 title: Welcome to my blog!
-My Name is Anu
+title: My Name is Anu
 ---
