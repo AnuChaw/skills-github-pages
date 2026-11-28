@@ -1,12 +1,12 @@
 ---
-layout: post
-title: "My first blog post"
-date: 2026-11-28
+layout: home
+title: Welcome to my blog!
 ---
 
-Welcome to my blog!
+# Welcome to my website!
 
-Today I built my first website with GitHub Pages.
-I customized my homepage and learned how to create a blog post.
+I'm learning to build a blog with GitHub Pages.
 
-I'm excited to share more here!
+## About me
+I enjoy learning new things and sharing what I discover.
+---
